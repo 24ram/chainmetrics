@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 10%, #16233b 0%, #020617 60%);
+  color: #e2e8f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Prevent image issues */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+main,
+section,
+.stats-container,
+.sidebar-box {
+  background: transparent;
+}
+
+table {
+  background: transparent;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* Soft card hover depth */
+section:hover,
+.sidebar-box:hover,
+.stats-container .card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}

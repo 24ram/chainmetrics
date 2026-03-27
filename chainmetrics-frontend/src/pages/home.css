@@ -1,0 +1,31 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  background: #020617;
+  color: white;
+}
+
+/* Sidebar stays fixed left */
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  background: #0f172a;
+  padding: 20px;
+}
+
+/* Main content */
+.content {
+  flex: 1;
+  padding: 30px;
+  overflow-y: auto;
+}
+
+/* Fix headings spacing */
+.title {
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-bottom: 20px;
+  color: #94a3b8;
+}
